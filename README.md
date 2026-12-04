@@ -1,8 +1,8 @@
-<a href="https://muqy1818.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-dark.svg"><img src="assets/svg/header-light.svg" alt="Weijue Bu — Vision-language-action models for long-horizon manipulation. Embodied AI Algorithm Intern at Noematrix, incoming graduate student at Fudan TEAI."></picture></a>
+<a href="https://muqy1818.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-dark.svg"><img src="assets/svg/header-light.svg" alt="Weijue Bu — VLA models and robot-use agents for long-horizon manipulation. Embodied AI Algorithm Intern at Noematrix, incoming graduate student at Fudan TEAI."></picture></a>
 
 [Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [Blog](https://muqy1818.github.io/blog.html)
 
-I build VLA policies that stay fast enough for closed-loop control but still remember what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/); next year I start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/). Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement in embodied AI**: robots that get better from their own experience.
+I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/), and next year I start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/). Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
 
 ## Research
 
