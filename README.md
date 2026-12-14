@@ -1,6 +1,6 @@
 <a href="https://muqy1818.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-dark.svg"><img src="assets/svg/header-light.svg" alt="Weijue Bu — VLA models and robot-use agents for long-horizon manipulation. Embodied AI Algorithm Intern at Noematrix, incoming graduate student at Fudan TEAI."></picture></a>
 
-[Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [Research Notes](https://muqy1818.github.io/blog.html) &nbsp;/&nbsp; [CV (PDF)](https://muqy1818.github.io/static/Weijue-Bu-CV.pdf)
+[Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [CV (PDF)](https://muqy1818.github.io/static/Weijue-Bu-CV.pdf)
 
 I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/), and I will start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/) in Fall 2027. Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
 
