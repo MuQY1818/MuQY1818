@@ -1,8 +1,8 @@
 <a href="https://muqy1818.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-dark.svg"><img src="assets/svg/header-light.svg" alt="Weijue Bu — VLA models and robot-use agents for long-horizon manipulation. Embodied AI Algorithm Intern at Noematrix, incoming graduate student at Fudan TEAI."></picture></a>
 
-[Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [Blog](https://muqy1818.github.io/blog.html)
+[Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [Research Notes](https://muqy1818.github.io/blog.html) &nbsp;/&nbsp; [CV (PDF)](https://muqy1818.github.io/static/Weijue-Bu-CV.pdf)
 
-I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/), and next year I start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/). Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
+I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/), and I will start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/) in Fall 2027. Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
 
 ## Research
 
@@ -22,8 +22,8 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
     <td width="220" valign="top"><a href="https://muqy1818.github.io/chainvla-web/"><img src="assets/papers/chainvla.jpg" alt="ChainVLA" width="220"></a></td>
     <td valign="top">
       <b><a href="https://muqy1818.github.io/chainvla-web/">ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation</a></b><br>
-      <b>Weijue Bu</b>*, et al.<br>
-      <i>Under review</i> · <a href="https://muqy1818.github.io/chainvla-web/">Project Page</a>
+      Yuzhi Huang*, <b>Weijue Bu</b>*, et al.<br>
+      <i>Under review</i> · <a href="https://muqy1818.github.io/chainvla-web/">Project Page</a> · <a href="https://arxiv.org/abs/2608.02326">arXiv</a> · <a href="https://muqy1818.github.io/chainvla-web/#video">Video</a>
     </td>
   </tr>
   <tr>
@@ -44,7 +44,7 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
   </tr>
 </table>
 
-<sub>Also: [Conscious Gaze](https://arxiv.org/abs/2512.05546) (ICME 2026, first author) · [CALO](https://github.com/MuQY1818/calo-experiments) (IEEE TCC 2026) · PiN-Mod (under review) · \* equal contribution</sub>
+<sub>Also: [Conscious Gaze](https://arxiv.org/abs/2512.05546) (ICME 2026, first author) · [CALO](https://doi.org/10.1109/TCC.2026.3714912) (IEEE TCC 2026, [Code](https://github.com/MuQY1818/calo-experiments)) · PiN-Mod (under review) · \* equal contribution</sub>
 
 ## Open source
 
@@ -53,14 +53,14 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
     <td width="50%" valign="top">
       <a href="https://github.com/MuQY1818/macbot"><img src="assets/macbot-mark.svg" alt="macbot" width="48"></a><br>
       <b><a href="https://github.com/MuQY1818/macbot">macbot</a></b><br>
-      LeRobot on a MacBook: teleoperate, record, export and run ACT, π0.5 and SmolVLA, with fast inference on Apple silicon (π0.5 at ~165 ms per action chunk with MLX).<br>
-      <sub>Python · LeRobot · MLX · Apache-2.0 · <a href="https://pypi.org/project/macbot/">PyPI</a></sub>
+      LeRobot on a MacBook: teleoperate, record, export and run ACT, π0.5 and SmolVLA, with fast inference on Apple silicon (π0.5 at ~165 ms per 50-action chunk with MLX on an M5 Pro, recorded SO-101 observations).<br>
+      <sub>Python · LeRobot · MLX · Apache-2.0 · <a href="https://muqy1818.github.io/macbot/">Website</a> · <a href="https://pypi.org/project/macbot/">PyPI</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://muqy1818.github.io/OpenYoink/en/"><img src="assets/openyoink-icon.png" alt="OpenYoink" width="48"></a><br>
       <b><a href="https://github.com/MuQY1818/OpenYoink">OpenYoink</a></b><br>
       A free macOS drag-and-drop shelf and Dynamic Island for files, images, text and links, with Quick Look previews and multi-display support.<br>
-      <sub>SwiftUI · AppKit · MIT · <a href="https://github.com/MuQY1818/OpenYoink/releases/latest">Download</a></sub>
+      <sub>SwiftUI · AppKit · MIT · <a href="https://muqy1818.github.io/OpenYoink/en/">Website</a> · <a href="https://github.com/MuQY1818/OpenYoink/releases/latest">Download</a></sub>
     </td>
   </tr>
 </table>
@@ -81,7 +81,7 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
   <tr>
     <td align="center" width="170"><a href="https://teai.fudan.edu.cn/"><img src="assets/fudan-logo.png" alt="Fudan University" width="150"></a></td>
     <td><b>Incoming graduate student</b>, Fudan TEAI</td>
-    <td><sub>2027 –</sub></td>
+    <td><sub>Fall 2027 intake</sub></td>
   </tr>
   <tr>
     <td align="center" width="170"><a href="https://www.cumt.edu.cn/"><img src="assets/cumt-logo.png" alt="China University of Mining and Technology" width="150"></a></td>
