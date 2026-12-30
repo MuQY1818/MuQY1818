@@ -44,7 +44,7 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
   </tr>
 </table>
 
-<sub>Also: [Conscious Gaze](https://arxiv.org/abs/2512.05546) (ICME 2026, first author) · [CALO](https://doi.org/10.1109/TCC.2026.3714912) (IEEE TCC 2026, [Code](https://github.com/MuQY1818/calo-experiments)) · PiN-Mod (under review) · \* equal contribution</sub>
+<sub>Also: [Conscious Gaze](https://arxiv.org/abs/2512.05546) (ICME 2026, first author) · [CALO](https://doi.org/10.1109/TCC.2026.3714912) (IEEE TCC 2026, [Code](https://github.com/MuQY1818/calo-experiments)) · \* equal contribution</sub>
 
 ## Open source
 
