@@ -21,11 +21,11 @@ I work on VLA post-training at [Noematrix](https://www.noematrix.ai/), and I wil
 
 <table>
   <tr>
-    <td width="220" valign="top"><a href="https://muqy1818.github.io/chunkresume/#real"><img src="assets/papers/chunkresume.jpg" alt="ChunkResume: a robot arm picks cubes from a moving turntable" width="220"></a></td>
+    <td width="220" valign="top"><a href="https://muqy1818.github.io/static/assets/videos/chunkresume_thumb.mp4?v=2"><img src="assets/papers/chunkresume.jpg" alt="Play the ChunkResume preview: simulation and real-robot manipulation" width="220"></a></td>
     <td valign="top">
       <b><a href="https://muqy1818.github.io/chunkresume/">Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies</a></b><br>
       <b>Weijue Bu</b>, Jingfeng Zhang, Jilong Wang, Qiheng Lyu, Xingjun Ma<br>
-      <i>arXiv 2026</i> · First author · <a href="https://muqy1818.github.io/chunkresume/">Project Page</a> · <a href="https://github.com/MuQY1818/chunkresume">Code</a> · <a href="https://arxiv.org/abs/2612.46317">arXiv</a> · <a href="https://muqy1818.github.io/chunkresume/#real">Video</a>
+      <i>arXiv 2026</i> · First author · <a href="https://muqy1818.github.io/chunkresume/">Project Page</a> · <a href="https://github.com/MuQY1818/chunkresume">Code</a> · <a href="https://arxiv.org/abs/2612.46317">arXiv</a> · <a href="https://muqy1818.github.io/chunkresume/#videos">Video</a>
     </td>
   </tr>
   <tr>
