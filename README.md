@@ -2,12 +2,14 @@
 
 [Homepage](https://muqy1818.github.io/) &nbsp;/&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GHxEFRYAAAAJ) &nbsp;/&nbsp; [Email](mailto:weijue1215@163.com) &nbsp;/&nbsp; [CV (PDF)](https://muqy1818.github.io/static/Weijue-Bu-CV.pdf)
 
-I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. Right now that means post-training VLA models at [Noematrix](https://www.noematrix.ai/), and I will start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/) in Fall 2027. Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
+I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for closed-loop control while remembering what they have done over a long task. In [ChunkResume](https://muqy1818.github.io/chunkresume/), we align consecutive action chunks so a robot can skip repeated commands when it replans, without retraining the policy.
+
+I work on VLA post-training at [Noematrix](https://www.noematrix.ai/), and I will start graduate study at [Fudan TEAI](https://teai.fudan.edu.cn/) in Fall 2027. Before this I was at [Tsinghua SIGS](https://www.sigs.tsinghua.edu.cn/), where I was co-first author of ChainVLA and RoboStream. The longer-term question I care about is **recursive self-improvement (RSI) in embodied AI**: agents and policies that keep getting better from their own experience.
 
 ## Research
 
 <p>
-  <a href="https://muqy1818.github.io/chainvla-web/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/research-01-dark.svg"><img src="assets/svg/research-01-light.svg" alt="01 Execution state across action chunks (ChainVLA)" width="48%"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://muqy1818.github.io/chunkresume/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/research-01-dark.svg"><img src="assets/svg/research-01-light.svg" alt="01 Execution state across action chunks (ChunkResume, ChainVLA)" width="48%"></picture></a>&nbsp;&nbsp;&nbsp;
   <a href="https://robostream123.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/research-02-dark.svg"><img src="assets/svg/research-02-light.svg" alt="02 Memory for long-horizon manipulation (RoboStream)" width="48%"></picture></a>
 </p>
 <p>
@@ -18,6 +20,14 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
 ## Selected publications
 
 <table>
+  <tr>
+    <td width="220" valign="top"><a href="https://muqy1818.github.io/chunkresume/#real"><img src="assets/papers/chunkresume.jpg" alt="ChunkResume: a robot arm picks cubes from a moving turntable" width="220"></a></td>
+    <td valign="top">
+      <b><a href="https://muqy1818.github.io/chunkresume/">Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies</a></b><br>
+      <b>Weijue Bu</b>, Jingfeng Zhang, Jilong Wang, Qiheng Lyu, Xingjun Ma<br>
+      <i>arXiv 2026</i> · First author · <a href="https://muqy1818.github.io/chunkresume/">Project Page</a> · <a href="https://github.com/MuQY1818/chunkresume">Code</a> · <a href="https://arxiv.org/abs/2612.46317">arXiv</a> · <a href="https://muqy1818.github.io/chunkresume/#real">Video</a>
+    </td>
+  </tr>
   <tr>
     <td width="220" valign="top"><a href="https://muqy1818.github.io/chainvla-web/"><img src="assets/papers/chainvla.jpg" alt="ChainVLA" width="220"></a></td>
     <td valign="top">
@@ -92,6 +102,7 @@ I work on VLA policies and **robot-use agents (RUAs)** that stay fast enough for
 
 ## News
 
+- **2026.12** · Released [ChunkResume](https://muqy1818.github.io/chunkresume/) on [arXiv](https://arxiv.org/abs/2612.46317), with code on [GitHub](https://github.com/MuQY1818/chunkresume)
 - **2026.11** · Mind2Act World is on [arXiv](https://arxiv.org/abs/2611.26444), with benchmark code on [GitHub](https://github.com/Mind2Act/Mind2Act_World)
 - **2026.11** · Released [macbot](https://github.com/MuQY1818/macbot), LeRobot and VLA inference on a MacBook
 - **2026.10** · Joined Noematrix as an Embodied AI Algorithm Intern
