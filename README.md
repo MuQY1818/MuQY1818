@@ -21,7 +21,7 @@ I work on VLA post-training at [Noematrix](https://www.noematrix.ai/), and I wil
 
 <table>
   <tr>
-    <td width="220" valign="top"><a href="https://muqy1818.github.io/static/assets/videos/chunkresume_thumb.mp4?v=2"><img src="assets/papers/chunkresume.jpg" alt="Play the ChunkResume preview: simulation and real-robot manipulation" width="220"></a></td>
+    <td width="220" valign="top"><a href="https://muqy1818.github.io/static/assets/videos/chunkresume_thumb.mp4?v=3"><img src="assets/papers/chunkresume.jpg" alt="Play the comparison: in this ACT rollout, ChunkResume places the pot in 189 steps versus 246 with restart" width="220"></a></td>
     <td valign="top">
       <b><a href="https://muqy1818.github.io/chunkresume/">Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies</a></b><br>
       <b>Weijue Bu</b>, Jingfeng Zhang, Jilong Wang, Qiheng Lyu, Xingjun Ma<br>
